@@ -1,0 +1,58 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "AE",
+  "name": "United Arab Emirates"
+ },
+ "at": "2026-12-05T07:57:52Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 47450,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 10473,
+   "bytes": 899768
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 11141,
+   "bytes": 899785
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 11568,
+   "bytes": 899761
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 11301,
+   "bytes": 899791
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 2967,
+   "bytes": 245239
+  }
+ ],
+ "bytes": 3844344,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 1837,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 1837,
+    "bytes": 177328
+   }
+  ],
+  "bytes": 177328,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-ae",
+ "repositoryOf": 1,
+ "repositoryIndex": 1
+}
