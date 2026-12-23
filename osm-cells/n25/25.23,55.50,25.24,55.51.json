@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":25.23,"west":55.5,"north":25.24,"east":55.51},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2628312534",25.23157,55.50522,"","amenity/fountain"],["way/257234493",25.23208,55.50612,"","leisure/swimming_pool"]]}

@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "AE",
+  "name": "United Arab Emirates"
+ },
+ "at": "2026-12-23T10:15:53Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 3157,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 3157,
+   "bytes": 316902,
+   "south": 23.2293,
+   "north": 26.2084
+  }
+ ],
+ "bytes": 316902,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 88,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 88,
+    "bytes": 42574
+   }
+  ],
+  "bytes": 42574,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

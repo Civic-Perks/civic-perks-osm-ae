@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":25.52,"west":55.66,"north":25.53,"east":55.67},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1781502736",25.52565,55.66209,"","man_made/tower"],["way/166699645",25.52565,55.66221,"GSM","landuse/industrial"]]}

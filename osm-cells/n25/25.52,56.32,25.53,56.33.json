@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":25.52,"west":56.32,"north":25.53,"east":56.33},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8660054628",25.5239,56.32945,"","man_made/storage_tank"],["way/647319288",25.52451,56.32425,"Water Distribution","landuse/industrial"]]}
